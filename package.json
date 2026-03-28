@@ -1,0 +1,35 @@
+{
+  "name": "test-audit",
+  "version": "0.1.0",
+  "description": "Find functions with fake coverage — branches executed but behaviors untested",
+  "type": "module",
+  "bin": {
+    "test-audit": "./dist/cli.js"
+  },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "files": ["dist"],
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "lint": "tsc --noEmit"
+  },
+  "keywords": ["testing", "coverage", "audit", "vitest", "jest", "typescript", "ci"],
+  "author": "Waiting7777",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Waiting7777/test-audit"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.0",
+    "vitest": "^3.0.0",
+    "tsup": "^8.0.0"
+  },
+  "dependencies": {
+    "chalk": "^5.4.0",
+    "commander": "^13.0.0"
+  }
+}
