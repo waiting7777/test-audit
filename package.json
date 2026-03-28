@@ -8,7 +8,9 @@
   },
   "main": "./dist/index.js",
   "types": "./dist/index.d.ts",
-  "files": ["dist"],
+  "files": [
+    "dist"
+  ],
   "scripts": {
     "build": "tsup",
     "dev": "tsup --watch",
@@ -16,7 +18,15 @@
     "test:watch": "vitest",
     "lint": "tsc --noEmit"
   },
-  "keywords": ["testing", "coverage", "audit", "vitest", "jest", "typescript", "ci"],
+  "keywords": [
+    "testing",
+    "coverage",
+    "audit",
+    "vitest",
+    "jest",
+    "typescript",
+    "ci"
+  ],
   "author": "Waiting7777",
   "license": "MIT",
   "repository": {
@@ -24,9 +34,10 @@
     "url": "https://github.com/Waiting7777/test-audit"
   },
   "devDependencies": {
-    "typescript": "^5.7.0",
-    "vitest": "^3.0.0",
-    "tsup": "^8.0.0"
+    "@types/node": "^25.5.0",
+    "tsup": "^8.0.0",
+    "typescript": "^5.9.3",
+    "vitest": "^3.0.0"
   },
   "dependencies": {
     "chalk": "^5.4.0",

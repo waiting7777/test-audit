@@ -8,6 +8,7 @@ export default defineConfig({
   format: ["esm"],
   dts: true,
   clean: true,
+  external: ["typescript"],
   banner: {
     js: "#!/usr/bin/env node",
   },
